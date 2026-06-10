@@ -1,0 +1,993 @@
+problem_id,question,input_image,is_multi_img,answer,answer_type,difficulty,grade,subject,image_relavance,analysis,modality
+83,"For a certain task, it is known that each person completes the same amount of work per day, and that one person takes 10 days to finish. If $m$ people work together and finish in $n$ days, six pairs of numbers $(m, n)$ are selected and plotted on a coordinate system. Which of the following is correct?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch13-2024_06_15_24af9853dd19771e4af2g_0033_1.jpg', 'batch13-2024_06_15_24af9853dd19771e4af2g_0033_2.jpg', 'batch13-2024_06_15_24af9853dd19771e4af2g_0033_3.jpg', 'batch13-2024_06_15_24af9853dd19771e4af2g_0033_4.jpg']",True,C,choice,Low,Junior,Algebra,0,"Solution: According to the problem statement, $\frac{1}{10} m n=1$.
+
+Therefore, $m n=10$,
+
+Hence, $n=\frac{10}{m}$, where $m, n>0$ and are integers.
+
+Thus, the correct choice is C.
+
+【Insight】This problem examines the practical application of inverse proportionality. The key to solving it lies in establishing a functional model based on the given conditions.",text
+1917,"As shown in Figure 1, given that $\angle ABC = 50^\circ$, there is a triangle $BDE$ sharing the vertex $B$ with $\angle ABC$, where $\angle EBD = 45^\circ$.
+
+<image_1>
+
+Figure 1
+
+<image_2>
+
+Figure 2
+
+(1) If $BD$ bisects $\angle ABC$, find the measure of $\angle EBC$;
+
+(2) As shown in Figure 2, rotate the triangle clockwise around point $B$ by $\alpha$ degrees $\left(0^\circ < \alpha < 90^\circ\right)$, such that $\angle ABC$ and $\angle CBD$ are complementary,
+find the measure of $\angle EBC$.","['batch16-2024_06_15_442a221c0368ccf995c2g_0067_1.jpg', 'batch16-2024_06_15_442a221c0368ccf995c2g_0067_2.jpg']",True,"(1)70
+
+(2) $5^{\circ}$
+
+",multi-step,Low,Junior,Algebra,1,"(1) Solution: Since \( BD \) bisects \( \angle ABC \),
+
+\[
+\angle DBC = \frac{1}{2} \angle ABC = \frac{1}{2} \times 50^\circ = 25^\circ,
+\]
+
+\[
+\angle EBC = \angle EBD + \angle DBC = 45^\circ + 25^\circ = 70^\circ.
+\]
+
+(2) Solution: Since \( AB \perp BD \),
+
+\[
+\angle ABD = 90^\circ,
+\]
+
+\[
+\angle ABE = 90^\circ - 45^\circ = 45^\circ,
+\]
+
+\[
+\angle EBC = \angle ABC - \angle ABE = 50^\circ - 45^\circ = 5^\circ.
+\]
+
+**Key Insight:** This problem examines the concept of an angle bisector, which is a ray that divides an angle into two equal parts from the vertex, the properties of rotation, and the meaning of complementary angles (angles that sum to 90 degrees). Mastering these properties and definitions is crucial for solving the problem.",text
+1090,"The graph of the quadratic function $y = x^{2} + 2x$ could be ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch8-2024_06_14_e35fe70123f4447b467cg_0013_1.jpg', 'batch8-2024_06_14_e35fe70123f4447b467cg_0013_2.jpg', 'batch8-2024_06_14_e35fe70123f4447b467cg_0013_3.jpg', 'batch8-2024_06_14_e35fe70123f4447b467cg_0013_4.jpg']",True,C,choice,Low,Senior,Algebra,0,"Question Analysis: Since \( y = x^{2} + 2x = (x + 1)^{2} - 1 \), the graph opens upwards with its vertex at \((-1, -1)\) in the third quadrant. Among the options, only option \(\mathrm{C}\) meets these conditions, so the correct choice is \(\mathrm{C}\).
+
+Key Point: The graph of a quadratic function.",text
+417,"A cube's faces are labeled with numbers $1, 2, 3$, and negative numbers are placed on their opposite faces so that the sum of any two opposite faces is 0. After cutting the cube along certain edges, the following shapes are obtained. Among these shapes, the one where $x$ corresponds to the number -3 is ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>
+
+##","['batch25-2024_06_17_e5f356909807fe2710f3g_0091_1.jpg', 'batch25-2024_06_17_e5f356909807fe2710f3g_0091_2.jpg', 'batch25-2024_06_17_e5f356909807fe2710f3g_0091_3.jpg', 'batch25-2024_06_17_e5f356909807fe2710f3g_0091_4.jpg']",True,A,choice,Low,Junior,Algebra,0,"Solution: A. $x=-3$
+
+B. $x=-2$
+
+C. $x=-2$
+
+D. $x=-2$
+
+Therefore, the correct answer is: A
+
+[Key Point] This question primarily examines the text on opposite faces of a cube. Pay attention to the spatial representation of the cube and approach the problem by analyzing the opposite faces to derive and solve the question.",text
+962,"The graph of the inverse proportion function $y = -\frac{6}{x}$ is approximately ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch13-2024_06_15_21ae9a88b517218f12e9g_0078_1.jpg', 'batch13-2024_06_15_21ae9a88b517218f12e9g_0078_2.jpg', 'batch13-2024_06_15_21ae9a88b517218f12e9g_0078_3.jpg', 'batch13-2024_06_15_21ae9a88b517218f12e9g_0078_4.jpg']",True,C,choice,Low,Senior,Algebra,0,"Solution: Since \( k = -6 < 0 \),
+
+the graph of the inverse proportional function \( y = -\frac{6}{x} \) lies in the second and fourth quadrants.
+
+Therefore, the correct choice is: C.
+
+**Key Insight:** This question tests the understanding of the graph and properties of inverse proportional functions. Mastering the influence of the sign of \( k \) on the graph is crucial for solving the problem.",text
+759,"As shown in the figure, these are the shadows of a tree and a flagpole at the same moment in the school. If the height of the tree is 3 meters and its shadow is 1.2 meters long, and the height of the flagpole is 5 meters, then the length of its shadow is ( ).
+
+<image_1>
+
+Flagpole and Shadow
+
+<image_2>
+A. 4 meters
+B. 2 meters
+C. 1.8 meters
+D. 3.6 meters","['batch32-2024_06_14_b37cc082ac7e3fd7d5d9g_0009_1.jpg', 'batch32-2024_06_14_b37cc082ac7e3fd7d5d9g_0009_2.jpg']",True,B,choice,Low,Junior,Arithmetic,1,"Solution: Let the length of the flagpole's shadow be \( x \). According to the problem, the two figures are similar, so we have the proportion:
+
+\[
+\frac{3}{5} = \frac{1.2}{x}
+\]
+
+Solving for \( x \), we get:
+
+\[
+x = 2 \text{ meters}
+\]
+
+After verification, \( x = 2 \) is indeed the solution to the original equation.
+
+Therefore, the correct choice is: **B**",text
+1023,"The following figures are named after mathematicians. The number of figures that are axisymmetric is
+
+( )
+
+<image_1>
+
+Zhao Shuang's String Diagram
+
+<image_2>
+
+Koch Snowflake
+
+<image_3>
+
+Descartes' Heart Curve
+
+<image_4>
+
+Fibonacci Spiral
+A. 1
+B. 2
+C. 3
+D. 4","['batch10-2024_06_14_1fc8b75729663205496ag_0037_1.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0037_2.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0037_3.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0037_4.jpg']",True,B,choice,Low,Junior,Combinatorics,0,"Solution: The Zhao Shuang string diagram is not an axisymmetric figure;
+
+The Koch curve is an axisymmetric figure;
+
+The Cartesian heart-shaped curve is an axisymmetric figure;
+
+The Fibonacci spiral is not an axisymmetric figure.
+
+Therefore, there are a total of two axisymmetric figures,
+
+Hence, the correct choice is: B.
+
+[Key Point] This question primarily examines the concept of axisymmetric figures. The key to determining an axisymmetric figure lies in identifying the axis of symmetry, where the two parts of the figure can coincide upon folding.",text
+1541,"There is a die, and its three orientations are shown in the figures. The sum of the dots on the bottom faces in these three orientations is $\qquad$.
+
+<image_1>
+
+(1)
+
+<image_2>
+
+(2)
+
+<image_3>
+
+(3)","['batch24-2024_06_15_2e5d00e8ed7276384599g_0083_1.jpg', 'batch24-2024_06_15_2e5d00e8ed7276384599g_0083_2.jpg', 'batch24-2024_06_15_2e5d00e8ed7276384599g_0083_3.jpg']",True,14,single-step,Low,Junior,Combinatorics,1,"Solution: According to the problem, face ""1"" is opposite to face ""6"", face ""4"" is opposite to face "" "", and face ""2"" is opposite to face ""3"". Therefore, the number of dots on the bottom faces for these three placements are $3$, $5$, and $6$ respectively, and their sum is 14.
+
+Thus, the answer is: 14.
+
+[Key Insight] This question examines the spatial structural characteristics of a cube. Pay attention to the spatial figure of the cube and analyze and solve the problem by considering the opposite faces.",text
+115,"As shown in the figure, pattern (6) is formed by combining two of the five basic shapes (1)(2)(3)(4)(5). These two basic shapes are ( )
+
+<image_1>
+
+(1)
+
+<image_2>
+
+(2)
+
+<image_3>
+
+(3)
+
+<image_4>
+
+(4)
+
+<image_5>
+
+(5)
+
+<image_6>
+
+(6)
+A. (1)(5)
+B. (2)(5)
+C. (3)(5)
+D. (2)(4)","['batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_1.jpg', 'batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_2.jpg', 'batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_3.jpg', 'batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_4.jpg', 'batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_5.jpg', 'batch14-2024_06_15_2c8530e5e37fb7a39800g_0046_6.jpg']",True,B,choice,Low,Junior,Combinatorics,1,"**Question Analysis:**  
+Pattern (6) can be transformed as shown in the figure below. By observing the figure, it can be deduced that the basic shapes composing pattern (6) are (2) and (5). Therefore, the correct answer is **B**.
+
+<image_7>
+
+(6)
+
+**Key Point:** Translation of shapes.",text
+1798,"As shown in Figure (1), it represents 1 table and 6 chairs (each small semicircle represents 1 chair). If $n$ tables are arranged in this way, the number of chairs required is $\qquad$.
+
+<image_1>
+
+(1)
+
+<image_2>
+
+(2)
+
+<image_3>
+
+(3)","['batch26-2024_06_17_70b1fe4582aa6a3c238ag_0027_1.jpg', 'batch26-2024_06_17_70b1fe4582aa6a3c238ag_0027_2.jpg', 'batch26-2024_06_17_70b1fe4582aa6a3c238ag_0027_3.jpg']",True,$4 n+2 / 2+4 n$,single-step,Low,Junior,Combinatorics,0,"Solution: By analyzing the diagram, we observe the following pattern: With 1 dining table, there are 6 chairs. For each additional table beyond the first, 4 more chairs are added. Therefore, with a total of \( n \) dining tables, the number of chairs is calculated as \( 6 + 4(n - 1) = 4n + 2 \). Hence, the answer is \( 4n + 2 \).
+
+[Key Insight] This problem tests the ability to identify patterns in graphical representations. The key to solving it lies in recognizing the underlying rule governing the relationship between the number of tables and chairs.",text
+559,"After folding a square piece of paper as shown in (1) and (2) in the figure, then cutting along the dotted line in (3), and finally unfolding the paper piece in (4), the resulting pattern should be one of the following patterns ( )
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>","['batch35-2024_06_17_0f1da1946bcafdc7bf2fg_0058_1.jpg', 'batch35-2024_06_17_0f1da1946bcafdc7bf2fg_0058_2.jpg', 'batch35-2024_06_17_0f1da1946bcafdc7bf2fg_0058_3.jpg', 'batch35-2024_06_17_0f1da1946bcafdc7bf2fg_0058_4.jpg', 'batch35-2024_06_17_0f1da1946bcafdc7bf2fg_0058_5.jpg']",True,B,choice,Low,Elementary,Combinatorics,1,"Question Analysis: Strictly follow the sequence in the diagram: fold to the right, then fold upwards, cut out a small rectangle from the midpoint of the top side of the square, and cut out another small rectangle from the bottom left corner of the square. Unfold to arrive at the conclusion.
+
+Therefore, choose B.
+
+Exam Focus: Paper-cutting problem.",text
+244,"Among the following life and production phenomena, those that cannot be explained by the basic fact 'two points determine a straight line' are ()
+
+<image_1>
+
+A single ink line is drawn on a flat plate
+
+<image_2>
+
+Construction workers build walls
+
+<image_3>
+
+Teacups are placed in the meeting place
+
+<image_4>
+
+A curved river is straightened
+A. 1
+B. 2
+C. 3
+D. 4","['batch20-2024_05_23_688a28ab97635c6136b7g_0008_1.jpg', 'batch20-2024_05_23_688a28ab97635c6136b7g_0008_2.jpg', 'batch20-2024_05_23_688a28ab97635c6136b7g_0008_3.jpg', 'batch20-2024_05_23_688a28ab97635c6136b7g_0008_4.jpg']",True,A,choice,Low,Junior,Logic,0,"The phenomena of life and production depicted in the first, second, and third images can be explained by the fundamental fact that ""two points determine a straight line."" The knowledge utilized in the fourth image is that ""the shortest distance between two points is a straight line segment.""
+
+Therefore, the correct choice is: A.
+
+[Key Point] This question primarily examines the properties of straight lines and line segments. Correctly understanding these properties is crucial for solving the problem.",text
+302,"To prove that the proposition ""a quadrilateral with equal diagonals is a rectangle"" is a false statement, which of the following figures, as shown, can be used as a counterexample? ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch23-2024_06_14_3747c890d3421d4291e7g_0073_1.jpg', 'batch23-2024_06_14_3747c890d3421d4291e7g_0073_2.jpg', 'batch23-2024_06_14_3747c890d3421d4291e7g_0073_3.jpg', 'batch23-2024_06_14_3747c890d3421d4291e7g_0073_4.jpg']",True,A,choice,Low,Junior,Logic,0,"Solution: As shown in Figure $A$, a quadrilateral with equal diagonals is not necessarily a rectangle; it could also be an isosceles trapezoid. Therefore, the correct choice is: A.
+
+[Key Insight] This question tests the ability to judge the validity of propositions. Solving it based on the relevant knowledge points is crucial.",text
+991,"Xiaoxin folded a piece of paper (as shown in the figure) into a cube-shaped box and placed a bottle of ink inside. The box was mixed with others on the table. By observing only, choose the box where the ink is located ( )
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>","['batch10-2024_06_14_6a6aed9af688e70907d8g_0085_1.jpg', 'batch10-2024_06_14_6a6aed9af688e70907d8g_0085_2.jpg', 'batch10-2024_06_14_6a6aed9af688e70907d8g_0085_3.jpg', 'batch10-2024_06_14_6a6aed9af688e70907d8g_0085_4.jpg', 'batch10-2024_06_14_6a6aed9af688e70907d8g_0085_5.jpg']",True,B,choice,Low,Elementary,Logic,1,"Solution: Based on the characteristics and positions of the various symbols in the unfolded diagram, it can be determined that the ink is inside box $B$.
+
+Therefore, the correct choice is: B.
+
+[Key Insight] This question tests the understanding of the surface unfolding of a cube and spatial imagination skills. Common pitfalls and confusions: Students may inaccurately imagine the positions of the related diagrams, leading to incorrect choices. To solve such problems, it is advisable to physically manipulate the objects, which can help clarify the situation.",text
+352,"An example that demonstrates that the statement ""equal angles are opposite angles"" is false is ( )
+A. 
+
+<image_1>
+B. 
+
+<image_2>
+C. 
+
+<image_3>
+D. 
+
+<image_4>","['batch24-2024_06_15_62e79cb351f5324a756dg_0001_1.jpg', 'batch24-2024_06_15_62e79cb351f5324a756dg_0001_2.jpg', 'batch24-2024_06_15_62e79cb351f5324a756dg_0001_3.jpg', 'batch24-2024_06_15_62e79cb351f5324a756dg_0001_4.jpg']",True,A,choice,Low,Junior,Logic,0,"In option A, both angles are $30^{\circ}$, but they are not vertical angles, thus meeting the condition of the question;
+
+In option B, both angles are $30^{\circ}$ and they are vertical angles, thus not meeting the condition of the question;
+
+In options C and D, the two angles are not equal, thus not meeting the condition of the question.
+
+Therefore, the correct choice is: A.
+
+[Highlight] This question tests the judgment of the truth of propositions. A correct proposition is called a true proposition, and an incorrect one is called a false proposition. The key to judging the truth of a proposition lies in being familiar with the properties and theorems in the textbook.",text
+752,"As shown in the figure, which of the following is not stable?
+
+A.
+
+<image_1>
+
+B.
+
+<image_2>
+
+C.
+
+<image_3>
+
+D.
+
+<image_4>","['batch5-2024_06_14_01becfa046433bf11e2fg_0092_1.jpg', 'batch5-2024_06_14_01becfa046433bf11e2fg_0092_2.jpg', 'batch5-2024_06_14_01becfa046433bf11e2fg_0092_3.jpg', 'batch5-2024_06_14_01becfa046433bf11e2fg_0092_4.jpg']",True,B,choice,Low,Junior,Logic,0,"Solution: A, C, and D are composed of multiple triangles, which provide stability. B is a quadrilateral and does not have stability. Therefore, the correct choice is B.",text
+960,"During intense exercise, a person's heart rate increases. When the exercise stops, the relationship between the number of heartbeats $N$ (times) and the time $s$ (minutes) can be roughly represented by the graph ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>
+
+Page 7 of 67","['batch13-2024_06_15_81899374b5ba46ffb08ag_0012_1.jpg', 'batch13-2024_06_15_81899374b5ba46ffb08ag_0012_2.jpg', 'batch13-2024_06_15_81899374b5ba46ffb08ag_0012_3.jpg', 'batch13-2024_06_15_81899374b5ba46ffb08ag_0012_4.jpg']",True,D,choice,Low,Junior,Statistics,0,"After a normal person stops engaging in intense exercise, the heart rate gradually decreases from fast to slow over time, approaching the normal resting heart rate. This means that during this period, the heart rate \( N \) (beats) and time \( s \) (minutes) are inversely proportional. Therefore, the graph representing this relationship is roughly the one shown in option D.
+
+Thus, the correct choice is D.
+
+【Highlight】Key point: Application of inverse proportionality functions.",text
+343,"Given that point $P(a-1, a+2)$ is in the second quadrant of the Cartesian coordinate system, the range of values for $a$ on the number line can be represented as ( ) (shaded part).
+A. 
+
+<image_1>
+B. 
+
+<image_2>
+C. 
+
+<image_3>
+D. 
+
+<image_4>
+
+##","['batch24-2024_06_15_1ba61d31fb821579f313g_0029_1.jpg', 'batch24-2024_06_15_1ba61d31fb821579f313g_0029_2.jpg', 'batch24-2024_06_15_1ba61d31fb821579f313g_0029_3.jpg', 'batch24-2024_06_15_1ba61d31fb821579f313g_0029_4.jpg']",True,C,choice,Low,Senior,Analytic Geometry,0,"Solution: Since the point \( P(a-1, a+2) \) lies in the second quadrant of the Cartesian coordinate system, we have \( a-1 < 0 \) and \( a+2 > 0 \).
+
+Solving these inequalities gives \( -2 < a < 1 \).
+
+Therefore, the correct choice is C.",vision
+1004,"The area of a triangle is $15 \mathrm{~cm}^{2}$. The graph of the relationship between the height $y \mathrm{~cm}$ of the triangle on the base and the base $x \mathrm{~cm}$ is approximately ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch12-2024_06_15_bb3935bd5a335bd5cf98g_0010_1.jpg', 'batch12-2024_06_15_bb3935bd5a335bd5cf98g_0010_2.jpg', 'batch12-2024_06_15_bb3935bd5a335bd5cf98g_0010_3.jpg', 'batch12-2024_06_15_bb3935bd5a335bd5cf98g_0010_4.jpg']",True,D,choice,Low,Junior,Analytic Geometry,0,"Solution: Since \( x y = 30 \),
+
+Therefore, \( y = \frac{30}{x} \) (where \( x > 0 \) and \( y > 0 \)).
+
+Hence, the correct choice is D.
+
+[Key Point] This question tests the understanding of the graph of an inverse proportional function. Determining the range of the independent variable based on the actual situation is crucial.",vision
+131,"As shown in the figure, the ray of light enters from point $P$. After reflecting off the mirror $E F$, the point it passes through is ( )
+
+<image_1>
+
+Figure 1
+
+<image_2>
+
+Figure 2
+A. Point $A$
+B. Point $B$
+C. Point $C$
+D. Point $D$","['batch14-2024_06_15_553a3d3b134f0d1ad9a7g_0047_1.jpg', 'batch14-2024_06_15_553a3d3b134f0d1ad9a7g_0047_2.jpg']",True,B,choice,Low,Junior,Analytic Geometry,0,"Solution: As shown in the figure, the ray passing through point $P$ and point $B$ intersects at a point $O$,
+
+<image_3>
+
+Figure 1-1
+
+<image_4>
+
+Figure 1-2
+
+Therefore, the answer is: B.
+
+[Key Insight] This question tests the properties of axial symmetry transformation. The key to solving the problem lies in understanding the question and flexibly applying the knowledge learned to solve it.",vision
+1910,"As shown in the figure, in the rectangle $\mathrm{OABC}$, $\mathrm{O}$ is the origin of the plane rectangular coordinate system, and the coordinates of points $\mathrm{A}$ and $\mathrm{C}$ are $(3, 0)$ and $(0, 5)$ respectively. Point $\mathrm{B}$ is in the first quadrant.
+
+<image_1>
+
+(Figure 1)
+
+<image_2>
+
+(Figure 2)
+
+<image_3>
+
+(Figure 3)
+
+(1) In Figure 1, write down the coordinates of point $\mathrm{B}$;
+
+(2) In Figure 2, if a line $\mathrm{CD}$ passing through point $\mathrm{C}$ intersects $\mathrm{AB}$ at point $\mathrm{D}$, and divides the perimeter of rectangle $\mathrm{OABC}$ into two parts in the ratio of $3: 1$, find the coordinates of point $\mathrm{D}$;
+
+(3) In Figure 3, if the line segment $\mathrm{CD}$ in (2) is translated downward by 2 units to form $\mathrm{C}^{\prime} \mathrm{D}^{\prime}$, calculate the area of quadrilateral $\mathrm{OAD}^{\prime} \mathrm{C}^{\prime}$.","['batch16-2024_06_15_362fd3a118810e3be438g_0029_1.jpg', 'batch16-2024_06_15_362fd3a118810e3be438g_0029_2.jpg', 'batch16-2024_06_15_362fd3a118810e3be438g_0029_3.jpg']",True,"(1) B (3, 5); (2) (3, 4);（3）7.5.",multi-step,Low,Junior,Analytic Geometry,0,"Solution: (1) According to the problem, point B has coordinates (3, 5).
+
+(2) From the problem statement, we know that $\mathrm{OC} = \mathrm{AB} = 3$.
+
+Therefore, $\frac{DB + CB}{CO + OA + AD} = \frac{1}{3}$.
+
+This implies $(5 - \mathrm{AD} + 3) : (5 + 3 + \mathrm{AD}) = 1 : 3$, leading to $8 + \mathrm{AD} = 3(8 - \mathrm{AD})$.
+
+Solving this, we find $\mathrm{AD} = 4$.
+
+Thus, the coordinates of point D are $(3, 4)$.
+
+(3) According to the problem: $\mathrm{C}^{\prime}(0, 3)$, $\mathrm{D}^{\prime}(3, 2)$.
+
+From the diagram, we have: $\mathrm{OA} = 3$, $\mathrm{AD}^{\prime} = 2$, $\mathrm{OC}^{\prime} = 3$.
+
+Therefore, the area of quadrilateral $OAD^{\prime}C^{\prime}$ is calculated as:
+\[
+\mathrm{S} = \frac{1}{2} \left(\mathrm{OC}^{\prime} + \mathrm{AD}^{\prime}\right) \cdot \mathrm{OA} = \frac{1}{2} \times (3 + 2) \times 3 = 7.5.
+\]",vision
+565,"A reconnaissance plane observes target $R$ at an elevation angle of $30^\circ$ from point $P$. After flying east for 2 minutes, it reaches point $Q$, where the elevation angle to target $R$ is $45^\circ$. Which of the following diagrams meets the criteria? ( ).
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+<image_3>
+D.
+
+<image_4>","['batch37-2024_06_14_06b63790d29ee4769a3eg_0092_1.jpg', 'batch37-2024_06_14_06b63790d29ee4769a3eg_0092_2.jpg', 'batch37-2024_06_14_06b63790d29ee4769a3eg_0092_3.jpg', 'batch37-2024_06_14_06b63790d29ee4769a3eg_0092_4.jpg']",True,A,choice,Low,Senior,Analytic Geometry,1,"According to the problem, the schematic diagram is obtained.
+
+<image_5>
+
+Therefore, the answer is: A.
+
+【Key Point】This question examines the practical application of solving right-angled triangles in the context of angle of depression problems. Correctly understanding the definition of the angle of depression is crucial for solving the problem.",vision
+1678,"The three views of a geometric figure composed of several small cubes are shown in the figure below. The number of small cubes that make up this geometric figure is $\qquad$.
+
+<image_1>
+
+Front view
+
+<image_2>
+
+Left view
+
+<image_3>
+
+Top view","['batch25-2024_06_17_5daa69e8a399ace673c6g_0024_1.jpg', 'batch25-2024_06_17_5daa69e8a399ace673c6g_0024_2.jpg', 'batch25-2024_06_17_5daa69e8a399ace673c6g_0024_3.jpg']",True,6,single-step,Low,Junior,Combinatorial Geometry,1,"From the top view, there are at least 4 small cubes, and from the front view, there are at least 6 small cubes. Combining this with the side view, there are only 6 small cubes.
+
+Therefore, the answer is: 6.
+
+[Highlight] This question tests the students' mastery and flexible application of the three-view drawing, determining the shape of an object based on the three views, and also assesses the students' spatial imagination skills.",vision
+409,"A geometric solid is built with small cubes. The shapes viewed from the front, left, and top are shown in the figures. This geometric solid is made of ( ) small cubes.
+
+<image_1>
+
+View from the front
+
+<image_2>
+
+View from the left
+
+<image_3>
+
+View from above
+A. 6
+B. 5
+C. 4
+D. 3","['batch25-2024_06_17_cd2fbf97f9f5f7e75de7g_0088_1.jpg', 'batch25-2024_06_17_cd2fbf97f9f5f7e75de7g_0088_2.jpg', 'batch25-2024_06_17_cd2fbf97f9f5f7e75de7g_0088_3.jpg']",True,A,choice,Low,Junior,Combinatorial Geometry,1,"Solution: Based on the three-view drawing, it can be determined that there are 2 layers in total. The first layer consists of 4 small squares, and the second layer has 2 small cubes on the left, as shown in the figure.
+
+<image_4>
+
+Therefore, this geometric shape is composed of 6 small cubes.
+
+Hence, the correct choice is: A.
+
+[Key Insight] This question tests the ability to reconstruct a geometric shape from its three-view drawing. Accurate interpretation of the drawing is crucial for solving the problem.",vision
+121,"Among the figures in the options below, which one has the longest perimeter?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch14-2024_06_15_42999df1f8dd14bc18ffg_0011_1.jpg', 'batch14-2024_06_15_42999df1f8dd14bc18ffg_0011_2.jpg', 'batch14-2024_06_15_42999df1f8dd14bc18ffg_0011_3.jpg', 'batch14-2024_06_15_42999df1f8dd14bc18ffg_0011_4.jpg']",True,A,choice,Low,Elementary,Combinatorial Geometry,0,"Solution: 
+
+A. From the figure, it can be deduced that its perimeter is greater than \(12 \mathrm{~cm}\).
+
+B. From the figure, it can be deduced that its perimeter is \(12 \mathrm{~cm}\).
+
+C. From the figure, it can be deduced that its perimeter is \(12 \mathrm{~cm}\).
+
+D. From the figure, it can be deduced that its perimeter is \(12 \mathrm{~cm}\).
+
+Therefore, the longest perimeter is that of A.
+
+Hence, the correct choice is: A.
+
+【Key Insight】This question primarily tests the understanding of the translation of shapes, and the correct application of the properties of translation is crucial to solving the problem.",vision
+1698,"To stack a geometric shape using several small cubes, the shape viewed from the front and from above is shown in the figures below. The maximum number of small cubes required is $\qquad$.
+
+<image_1>
+
+Viewed from the front
+
+<image_2>
+
+Viewed from above","['batch25-2024_06_17_6aff45ce53b1253d001bg_0002_1.jpg', 'batch25-2024_06_17_6aff45ce53b1253d001bg_0002_2.jpg']",True,9,single-step,Low,Junior,Combinatorial Geometry,1,"Solution: From the top view, we can determine that the bottom layer consists of 6 small cubes.
+
+From the front view, we can see that the first, second, and third columns can each have 2 cubes.
+
+Therefore, the maximum number of cubes required is $6 + 3 = 9$.
+
+Hence, the answer is: 9.
+
+[Key Insight] This problem tests students' understanding and flexible application of three-view drawings, as well as their spatial imagination skills. The key to solving the problem lies in starting with the top view for consideration.",vision
+1619,"The geometric figure composed of several small cubes of the same size is shown as viewed from above and from the front. The minimum number of small cubes in this geometric figure is $\qquad$.
+
+<image_1>
+
+Viewed from above
+
+<image_2>
+
+Viewed from the front","['batch25-2024_06_17_4dfbb5a57aa37617b8fbg_0045_1.jpg', 'batch25-2024_06_17_4dfbb5a57aa37617b8fbg_0045_2.jpg']",True,9,single-step,Low,Junior,Combinatorial Geometry,1,"Solution: As shown in the figure, the minimum number of small cubes in this geometric figure is $2 + 1 + 1 + 1 + 1 + 3 = 9$ (units).
+
+<image_3>
+
+View from above
+
+<image_4>
+
+Front view
+
+Therefore, the answer is: 9.
+
+[Key Insight] This question tests the ability to determine a geometric figure from its three views. The key to solving it lies in understanding the definition of the three views, a common type of question in middle school exams.",vision
+701,"As shown in the figure, it is a three-way connector for a water pipe, and its left view is ( )
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>","['batch25-2024_06_17_26a127df8b63912ac416g_0074_1.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0074_2.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0074_3.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0074_4.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0074_5.jpg']",True,B,choice,Low,Junior,Descriptive Geometry,1,"Solution: Its left view consists of a circle at the bottom and a rectangle on top, with the bottom side of the rectangle connected to the cylinder below.
+
+Therefore, the correct choice is: B.",vision
+546,"The three views of a geometric solid are shown as follows, then which of the following solids could it be ( )
+
+<image_1>
+
+Front View
+
+<image_2>
+
+Left View
+
+<image_3>
+
+Top View
+A.
+
+<image_4>
+B.
+
+<image_5>
+C.
+
+<image_6>
+D.
+
+<image_7>","['batch33-2024_06_14_4c8122bf8583225dfc55g_0091_1.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_2.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_3.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_4.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_5.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_6.jpg', 'batch33-2024_06_14_4c8122bf8583225dfc55g_0091_7.jpg']",True,A,choice,Low,Junior,Descriptive Geometry,1,"Solution: Based on the planar figures of the front view, left view, and top view, it can be determined that the geometric shape is A.
+
+Therefore, the answer is: A",vision
+740,"The following figures are congruent figures ( )
+
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+<image_4>","['batch9-2024_05_23_fba44ff85c69ee94778dg_0067_1.jpg', 'batch9-2024_05_23_fba44ff85c69ee94778dg_0067_2.jpg', 'batch9-2024_05_23_fba44ff85c69ee94778dg_0067_3.jpg', 'batch9-2024_05_23_fba44ff85c69ee94778dg_0067_4.jpg']",True,B,choice,Low,Junior,Descriptive Geometry,0,"A. The two figures are similar, incorrect;
+
+B. The two figures are congruent, correct;
+
+C. The two figures are similar, incorrect;
+
+D. The two figures are not congruent, incorrect;
+
+Therefore, choose B.",vision
+1729,"As shown in the figure, the following are the three views of a geometric body. What is this geometric body?
+
+<image_1>
+
+Front View
+
+<image_2>
+
+Top View","['batch25-2024_06_17_77dae53a40120b5475d5g_0095_1.jpg', 'batch25-2024_06_17_77dae53a40120b5475d5g_0095_2.jpg']",True,hollow cylinder,single-step,Low,Junior,Descriptive Geometry,1,"As shown in the figure, two of the three views of this geometric solid are rectangles, and one view is a circular ring, indicating that the geometric solid is a hollow cylinder.
+
+Therefore, the answer is a hollow cylinder.
+
+[Key Insight] This question tests the ability to determine the shape of a geometric solid from its three views, primarily assessing students' spatial imagination and understanding of three-dimensional shapes.",vision
+189,"As shown in the figure, the front view of the object is $(\quad)$
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>
+
+##","['batch19-2024_05_24_0a1ad522308a2b92a15dg_0073_1.jpg', 'batch19-2024_05_24_0a1ad522308a2b92a15dg_0073_2.jpg', 'batch19-2024_05_24_0a1ad522308a2b92a15dg_0073_3.jpg', 'batch19-2024_05_24_0a1ad522308a2b92a15dg_0073_4.jpg', 'batch19-2024_05_24_0a1ad522308a2b92a15dg_0073_5.jpg']",True,B,choice,Low,Junior,Descriptive Geometry,1,"From the front view, it can be seen that there is a diagonal line inside the quadrilateral, and the diagonal line starts from the angle at the bottom right side, hence option B is chosen.
+
+【Key Point】This question tests the understanding of three-view drawings, and the key to solving it lies in mastering the method of determining the front view.",vision
+766,"As shown in the figure, the two triangles are congruent. The measure of angle $\alpha$ is ( )
+
+<image_1>
+
+b
+
+<image_2>
+A. $58^{\circ}$
+B. $72^{\circ}$
+C. $50^{\circ}$
+D. $60^{\circ}$","['batch10-2024_06_14_234bba88fa4a56aa2b46g_0023_1.jpg', 'batch10-2024_06_14_234bba88fa4a56aa2b46g_0023_2.jpg']",True,C,choice,Low,Junior,Metric Geometry,1,"Solution: Since the two triangles are congruent,
+
+therefore, $\alpha=50^{\circ}$.
+
+Thus, the correct choice is C.
+
+[Key Insight] This question tests the properties of congruent triangles. Remembering these properties and accurately identifying the corresponding angles in the diagram are crucial for solving the problem.",vision
+1015,"The angles $\angle 1$ and $\angle 2$ are complementary in which of the following figures?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>
+
+##","['batch10-2024_06_14_fd61d246744e8785fd79g_0043_1.jpg', 'batch10-2024_06_14_fd61d246744e8785fd79g_0043_2.jpg', 'batch10-2024_06_14_fd61d246744e8785fd79g_0043_3.jpg', 'batch10-2024_06_14_fd61d246744e8785fd79g_0043_4.jpg']",True,D,choice,Low,Junior,Metric Geometry,0,"According to the definition of complementary angles, if the sum of two angles is $90^{\circ}$, then these two angles are complementary.
+
+In option D, the sum of $\angle 1$ and $\angle 2$ is $90^{\circ}$, making them complementary angles.
+
+Therefore, the correct choice is D.
+
+【Key Point】This question tests the understanding of the definitions of complementary and supplementary angles. Based on the definition of complementary angles, remember that the sum of two angles is $90^{\circ}$, regardless of their positions.",vision
+210,"Given that the radius of circle $O$ is $O A = 2$, if $O B = \sqrt{5}$, which of the following correct figures could be obtained?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch19-2024_05_24_8204df6bb88539a906dfg_0013_1.jpg', 'batch19-2024_05_24_8204df6bb88539a906dfg_0013_2.jpg', 'batch19-2024_05_24_8204df6bb88539a906dfg_0013_3.jpg', 'batch19-2024_05_24_8204df6bb88539a906dfg_0013_4.jpg']",True,A,choice,Low,Junior,Metric Geometry,0,"Solution: Since the radius $OA$ of circle $O$ is 2, and $OB = \sqrt{5}$,
+
+$\therefore OA < OB$,
+
+$\therefore$ point $B$ is outside the circle,
+
+Therefore, the correct choice is: A.
+
+[Key Insight] This question examines the positional relationship between a point and a circle. The key to solving the problem lies in determining the relationship between the distance from the point to the center and the radius of the circle based on the given data. The difficulty level is not high.",vision
+1115,"As shown in Figure 1, villages A and B are located on opposite sides of a river (ignoring the width of the river). A wharf is to be constructed such that the sum of the distances from the wharf to both villages A and B is minimized. The point C shown in Figure 2 represents the desired location of the wharf. The reason for this is $\qquad$ .
+
+<image_1>
+
+Figure 1
+
+<image_2>
+
+Figure 2","['batch10-2024_06_14_1d3680966d15340f6fc7g_0020_1.jpg', 'batch10-2024_06_14_1d3680966d15340f6fc7g_0020_2.jpg']",True,"Between two points, the shortest path is a straight line",single-step,Low,Junior,Metric Geometry,1,"Solution: The point $C$ shown in Figure 2 is the location of the desired dock. The reason for this is that between two points, the shortest path is a straight line.
+
+Therefore, the answer is: Between two points, the shortest path is a straight line.
+
+[Key Insight] This question primarily examines the distance between two points. Understanding that the shortest path between two points is a straight line is crucial for solving the problem.",vision
+666,"Among the following quadrilaterals, which ones have equal diagonals?
+
+A.
+
+<image_1>
+
+B.
+
+<image_2>
+
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch23-2024_06_14_f513d891339227eeea32g_0012_1.jpg', 'batch23-2024_06_14_f513d891339227eeea32g_0012_2.jpg', 'batch23-2024_06_14_f513d891339227eeea32g_0012_3.jpg', 'batch23-2024_06_14_f513d891339227eeea32g_0012_4.jpg']",True,B,choice,Low,Junior,Metric Geometry,0,"Slightly; briefly; roughly; to omit; to delete; strategy; plan; scheme; to capture; to seize. (Note: The translation of ""略"" depends on the context in which it is used. The above are some common translations.)",vision
+385,"As shown in the figure, the geometric solid is part of a certain cylinder, and the cutting plane is a plane. The top view of the solid is ( )
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>","['batch25-2024_06_17_26a127df8b63912ac416g_0002_1.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0002_2.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0002_3.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0002_4.jpg', 'batch25-2024_06_17_26a127df8b63912ac416g_0002_5.jpg']",True,A,choice,Low,Junior,Solid Geometry,1,"Solution: The top view of the geometric solid is
+
+<image_6>
+Therefore, option A is selected.
+
+[Key Point] This question tests the understanding of the three views of a simple composite solid. The view seen from above is the top view, and it is important to note that invisible lines should be represented with dashed lines and must be drawn.",vision
+665,"Among the following geometric solids, which is a pyramid?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch33-2024_06_14_f557af24e20d9104e53fg_0016_1.jpg', 'batch33-2024_06_14_f557af24e20d9104e53fg_0016_2.jpg', 'batch33-2024_06_14_f557af24e20d9104e53fg_0016_3.jpg', 'batch33-2024_06_14_f557af24e20d9104e53fg_0016_4.jpg']",True,C,choice,Low,Junior,Solid Geometry,0,"Solution: The geometric shapes in the options are as follows: A. Cylinder; B. Cone; C. Quadrilateral Pyramid; D. Sphere; Therefore, the correct choice is: C.
+
+[Key Point] This question tests the recognition of geometric shapes, and mastering the characteristics of each geometric shape is the key to solving the problem.",vision
+1660,"As shown in the figure, the three views of a geometric solid formed by small cubes with a side length of 3 are given. Please determine the volume of the geometric solid.
+
+<image_1>
+
+Front view
+
+<image_2>
+
+Left view
+
+<image_3>
+
+Top view","['batch25-2024_06_17_4f92a1be4ee0234e0f7bg_0088_1.jpg', 'batch25-2024_06_17_4f92a1be4ee0234e0f7bg_0088_2.jpg', 'batch25-2024_06_17_4f92a1be4ee0234e0f7bg_0088_3.jpg']",True,135,single-step,Low,Junior,Solid Geometry,1,"By examining the three views, it is found that the geometric body is composed of a total of $1+4=5$ cubes.
+
+$\because$ The edge length of each cube is 3,
+
+$\therefore$ The volume of each cube is 27,
+
+$\therefore$ The volume of the geometric body is $5 \times 27=135$.
+
+Therefore, the answer is: 135.
+
+【Insight】This question tests the ability to determine the geometric body from three views. The key to solving the problem is to ascertain the number of cubes that make up the geometric body.",vision
+1102,"The net of a geometric solid is shown in the figure. The solid is ( )
+
+<image_1>
+A.
+
+<image_2>
+B.
+
+<image_3>
+C.
+
+<image_4>
+D.
+
+<image_5>","['batch10-2024_06_14_55584d21b09f596e3cf6g_0099_1.jpg', 'batch10-2024_06_14_55584d21b09f596e3cf6g_0099_2.jpg', 'batch10-2024_06_14_55584d21b09f596e3cf6g_0099_3.jpg', 'batch10-2024_06_14_55584d21b09f596e3cf6g_0099_4.jpg', 'batch10-2024_06_14_55584d21b09f596e3cf6g_0099_5.jpg']",True,A,choice,Low,Junior,Solid Geometry,1,"Solution: Based on the net provided, the geometric figure is a cylinder.
+
+Therefore, the correct choice is A.
+
+[Key Insight] This question primarily tests the understanding of nets of geometric figures. Mastering the nets of simple geometric figures is crucial for solving such problems.",vision
+1631,"As shown in the figure, the shape diagrams of a cylinder are observed from different directions. Calculate the lateral area of this cylinder based on the data in the figure. $\qquad$ (The result should retain $\pi$.)
+
+<image_1>
+
+View from the front
+
+<image_2>
+
+View from the left
+
+<image_3>
+
+View from above","['batch25-2024_06_17_4dfbb5a57aa37617b8fbg_0088_1.jpg', 'batch25-2024_06_17_4dfbb5a57aa37617b8fbg_0088_2.jpg', 'batch25-2024_06_17_4dfbb5a57aa37617b8fbg_0088_3.jpg']",True,$6 \pi$,single-step,Low,Senior,Solid Geometry,1,"Solution: From the diagram, it can be seen that the base diameter of the cylinder is 2, and the height is 3.
+
+Therefore, the lateral area $= 2 \cdot \pi \times 3 = 6\pi$.
+
+Hence, the answer is: $6\pi$.
+
+[Highlight] This question tests the three-dimensional view of geometric shapes and the spatial imagination ability of students, as well as the formula for the lateral area of a cylinder. The key to solving the problem lies in determining the base diameter and height of the cylinder from the front view.",vision
+954,"Among the following icons, which are axisymmetric figures? ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch10-2024_06_14_becff04b6620d764874eg_0053_1.jpg', 'batch10-2024_06_14_becff04b6620d764874eg_0053_2.jpg', 'batch10-2024_06_14_becff04b6620d764874eg_0053_3.jpg', 'batch10-2024_06_14_becff04b6620d764874eg_0053_4.jpg']",True,D,choice,Low,Junior,Transformation Geometry,0,"Solution:  
+A. It is not an axisymmetric figure and does not meet the requirement;  
+B. It is not an axisymmetric figure and does not meet the requirement;  
+C. It is not an axisymmetric figure and does not meet the requirement;  
+D. It is an axisymmetric figure and meets the requirement.  
+
+Therefore, the correct answer is: D.  
+
+**[Key Point]** This question tests the concept of axisymmetric figures. The key to solving it is understanding that if a figure can be folded along a straight line such that the two sides coincide, it is called an axisymmetric figure.",vision
+407,"Xiao Zhang took a picture with his phone to get Figure A, and after magnification, he got Figure B. The corresponding segment of segment AB in Figure A in Figure B is ( )
+
+<image_1>
+
+Figure A
+
+<image_2>
+
+Figure B
+A. FG
+B. FH
+C. EH
+D. EF","['batch25-2024_06_17_c861aa08a70db5000978g_0086_1.jpg', 'batch25-2024_06_17_c861aa08a70db5000978g_0086_2.jpg']",True,D,choice,Low,Junior,Transformation Geometry,1,"As shown in the diagram, points $\mathrm{A}$ and $\mathrm{E}$ are corresponding vertices,
+
+points $\mathrm{B}$ and $\mathrm{F}$ are corresponding vertices,
+
+and points $\mathrm{D}$ and $\mathrm{H}$ are corresponding vertices. Therefore, the corresponding line segment to $\mathrm{AB}$ in the second diagram is $\mathrm{EF}$. Hence, the correct choice is D.",vision
+997,"Among the following figures, which one has the most symmetry axes?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch10-2024_06_14_4ce737a200cf8fbade32g_0030_1.jpg', 'batch10-2024_06_14_4ce737a200cf8fbade32g_0030_2.jpg', 'batch10-2024_06_14_4ce737a200cf8fbade32g_0030_3.jpg', 'batch10-2024_06_14_4ce737a200cf8fbade32g_0030_4.jpg']",True,B,choice,Low,Junior,Transformation Geometry,0,"A. 3 axes of symmetry;
+
+B. 4 axes of symmetry;
+
+C. 2 axes of symmetry;
+
+D. 1 axis of symmetry;
+
+Therefore, the correct choice is: B.
+
+【Highlight】This question tests the understanding of the concept of axial symmetry and its practical application. The key to solving the problem lies in mastering the concept of axes of symmetry.",vision
+998,"The following figure that is not a central symmetric figure is ( )
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch14-2024_06_15_1c4aa1edbaf2c872d895g_0068_1.jpg', 'batch14-2024_06_15_1c4aa1edbaf2c872d895g_0068_2.jpg', 'batch14-2024_06_15_1c4aa1edbaf2c872d895g_0068_3.jpg', 'batch14-2024_06_15_1c4aa1edbaf2c872d895g_0068_4.jpg']",True,D,choice,Low,Junior,Transformation Geometry,0,"A is a centrally symmetric figure. Therefore, it cannot be chosen;
+
+B is a centrally symmetric figure. Therefore, it cannot be chosen;
+
+C is a centrally symmetric figure. Therefore, it cannot be chosen;
+
+D is not a centrally symmetric figure. Therefore, it can be chosen.
+
+Hence, choose D.
+
+[Key Point] This question examines the concept of a centrally symmetric figure: a centrally symmetric figure is one that looks for a center of symmetry and, after a 180-degree rotation, coincides with the original figure.",vision
+15,"In the following figures, which one is not an axisymmetric figure?
+A.
+
+<image_1>
+B.
+
+<image_2>
+C.
+
+<image_3>
+D.
+
+<image_4>","['batch10-2024_06_14_1fc8b75729663205496ag_0065_1.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0065_2.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0065_3.jpg', 'batch10-2024_06_14_1fc8b75729663205496ag_0065_4.jpg']",True,D,choice,Low,Junior,Transformation Geometry,0,"From the analysis, it can be determined that among the given figures, the one that does not belong to the axisymmetric figures is Figure D.
+Therefore, the answer is D.
+
+【Key Point】Understand the concept of axisymmetric figures. The key to identifying an axisymmetric figure lies in finding the axis of symmetry, where the two parts of the figure can coincide when folded along the axis.",vision

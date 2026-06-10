@@ -1,0 +1,576 @@
+problem_id,modality,answer_type,ground_truth,gpt_answer,gpt_correct,gpt_response
+83,text,choice,C,C,True,"Since one person takes 10 days, the total amount of work is:
+
+\[
+1 \times 10 = 10
+\]
+
+If \(m\) people work together and finish in \(n\) days, then:
+
+\[
+m \times n = 10
+\]
+
+So,
+
+\[
+n = \frac{10}{m}
+\]
+
+This means \(n\) is inversely proportional to \(m\). As the number of people \(m\) increases, the number of days \(n\) decreases.
+
+Some possible points are:
+
+\[
+(1,10),\ (2,5),\ (3,\tfrac{10}{3}),\ (4,\tfrac{5}{2}),\ (5,2),\ (10,1)
+\]
+
+These points form a decreasing curve, getting closer to the \(m\)-axis as \(m\) increases. Among the given graphs, option C matches this pattern.
+
+Therefore, the correct answer is C."
+1917,text,multi-step,"(1)70
+
+(2) $5^{\circ}$",N/A,False,(1) 70°; (2) 5°
+1090,text,choice,C,C,True,"For \(y=x^2+2x\):
+
+1. Factor the quadratic:
+\[
+y=x(x+2)
+\]
+So the \(x\)-intercepts are:
+\[
+x=0 \quad \text{and} \quad x=-2
+\]
+Thus, the graph passes through the origin and also crosses the \(x\)-axis at a negative \(x\)-value.
+
+2. Since the coefficient of \(x^2\) is positive, the parabola opens upward.
+
+3. The vertex is:
+\[
+x=-\frac{b}{2a}=-\frac{2}{2}=-1
+\]
+\[
+y=(-1)^2+2(-1)=1-2=-1
+\]
+So the vertex is \((-1,-1)\), which is below the \(x\)-axis and to the left of the \(y\)-axis.
+
+The graph that opens upward, passes through the origin, has another root on the negative \(x\)-axis, and has its vertex below the \(x\)-axis is Option C.
+
+Therefore, the correct answer is C."
+417,text,choice,A,A,True,"Since opposite faces of the cube sum to \(0\), \(x=-3\) exactly when the face labeled \(x\) is opposite the face labeled \(3\).
+
+Check each net by folding:
+
+- **A:** Folding the zigzag net shows that the face labeled \(x\) becomes opposite the face labeled \(3\). So here \(x=-3\).
+- **B:** \(x\) becomes opposite \(2\), not \(3\).
+- **C:** \(x\) becomes opposite \(2\), not \(3\).
+- **D:** \(x\) becomes opposite \(2\), not \(3\).
+
+Only option **A** has \(x\) opposite \(3\).
+
+Therefore, the correct answer is A."
+962,text,choice,C,C,True,"For the inverse proportion function
+
+\[
+y=-\frac{6}{x}
+\]
+
+we analyze the sign of \(y\) in different quadrants.
+
+1. If \(x>0\), then
+
+\[
+y=-\frac{6}{x}<0
+\]
+
+so the graph is in Quadrant IV.
+
+2. If \(x<0\), then
+
+\[
+y=-\frac{6}{x}>0
+\]
+
+so the graph is in Quadrant II.
+
+Thus, the graph has two branches: one in Quadrant II and one in Quadrant IV. It also has the \(x\)-axis and \(y\)-axis as asymptotes.
+
+Among the options, only Option C shows branches in Quadrants II and IV.
+
+Therefore, the correct answer is C."
+759,text,choice,B,B,True,"At the same moment, the sunlight angle is the same, so the tree and the flagpole form similar triangles with their shadows.
+
+For the tree:
+
+\[
+\frac{\text{height}}{\text{shadow}}=\frac{3}{1.2}
+\]
+
+For the flagpole:
+
+\[
+\frac{5}{x}=\frac{3}{1.2}
+\]
+
+Solve for \(x\):
+
+\[
+x=\frac{5 \times 1.2}{3}=2
+\]
+
+So the flagpole’s shadow is **2 meters** long.
+
+Therefore, the correct answer is B"
+1023,text,choice,B,B,True,"An axisymmetric figure has at least one line of symmetry.
+
+1. **Zhao Shuang's String Diagram**:  
+   The inner arrangement is like a rotated/pinwheel structure, so it generally does **not** have reflection symmetry.  
+   → Not axisymmetric.
+
+2. **Koch Snowflake**:  
+   The Koch snowflake has multiple lines of symmetry.  
+   → Axisymmetric.
+
+3. **Descartes' Heart Curve**:  
+   The heart-shaped curve is symmetric about a vertical axis.  
+   → Axisymmetric.
+
+4. **Fibonacci Spiral**:  
+   A spiral does not have a line of symmetry.  
+   → Not axisymmetric.
+
+So, there are **2** axisymmetric figures.
+
+Therefore, the correct answer is **B**."
+1541,text,single-step,14,N/A,False,14
+115,text,choice,B,B,True,"Divide pattern (6) into four equal square parts.
+
+- The **upper-right** and **lower-left** parts are diagonal half-grey/half-white squares, matching basic shape **(5)**, with one of them rotated.
+- The **upper-left** and **lower-right** parts are checkerboard-like squares with two opposite grey small squares, matching basic shape **(2)** after rotation.
+
+So pattern (6) is formed using basic shapes **(2)** and **(5)**.
+
+Therefore, the correct answer is **B**."
+1798,text,single-step,$4 n+2 / 2+4 n$,N/A,False,\(4n+2\)
+559,text,choice,B,B,True,"Step-by-step reasoning:
+
+1. **First fold (1):**  
+   The square is folded along the vertical middle line, so the left half overlaps the right half.
+
+2. **Second fold (2):**  
+   The resulting rectangle is folded along the horizontal middle line, making a smaller square.  
+   In this folded square:
+   - One side represents a **folded edge**.
+   - The top edge is a **free outer edge**.
+
+3. **Cutting in (3):**
+   - The cut near the **top edge** creates a notch on an outer edge. When the paper is unfolded, this notch appears symmetrically on the top and bottom sides.
+   - The cut near the **folded corner** becomes a hole at the center after both folds are opened.
+
+4. **Unfolding:**
+   The final figure should therefore have:
+   - Symmetric notches on the outer top and bottom edges.
+   - A single square hole in the center.
+   - No extra side holes or two separate inner holes.
+
+Among the options, only **Option B** matches this pattern.
+
+Therefore, the correct answer is B"
+244,text,choice,A,A,True,"Step-by-step reasoning:
+
+1. **A single ink line is drawn on a flat plate**  
+   This uses two fixed points to snap/draw a straight ink line. It can be explained by **“two points determine a straight line.”**
+
+2. **Construction workers build walls**  
+   Workers often use a string fixed at two points to keep the wall straight. This can also be explained by **“two points determine a straight line.”**
+
+3. **Teacups are placed in the meeting place**  
+   To arrange teacups neatly in a straight row, people can align them using two reference points. This can be explained by **“two points determine a straight line.”**
+
+4. **A curved river is straightened**  
+   This is mainly explained by the fact that **the line segment between two points is the shortest**, not by “two points determine a straight line.”
+
+So, only **1** phenomenon cannot be explained by the basic fact “two points determine a straight line.”
+
+Therefore, the correct answer is **A**."
+302,text,choice,A,A,True,"To disprove the statement **“a quadrilateral with equal diagonals is a rectangle,”** we need a **counterexample**:
+
+1. It must be a **quadrilateral**.
+2. Its **diagonals must be equal**.
+3. It must **not be a rectangle**.
+
+Now consider the options:
+
+- **A** shows an isosceles trapezoid. An isosceles trapezoid has **equal diagonals**, but it is **not a rectangle**.
+- **B** does not show equal diagonals.
+- **C** is a rectangle, so it supports the statement rather than disproving it.
+- **D** is a square, which is also a rectangle, so it also does not disprove the statement.
+
+Thus, figure **A** is a counterexample.
+
+Therefore, the correct answer is A."
+991,text,choice,B,C,False,"Label the six squares in the net:
+
+- The two end squares of the long strip have the triangular shading.
+- The square above the strip has the circle.
+- The other squares are blank.
+
+When folded:
+
+1. The four squares in the horizontal strip become the four side faces of the cube.
+2. The circle face is adjacent to the two blank side faces and also adjacent to the two triangular side faces, but the order of these faces is fixed.
+3. The two triangular faces are not interchangeable, because their diagonals and shaded halves point in different directions after folding.
+
+Checking the options:
+
+- **A** has the circle on top, but the triangular faces appear in the wrong relative order/orientation.
+- **B** hides the circle, but the two triangular faces do not match the folding orientation.
+- **D** puts the circle on the right, but the triangular face that should be adjacent to it has the wrong diagonal/shaded direction.
+- **C** correctly places the circle face adjacent to a blank top face and the triangular side face with the correct orientation.
+
+Therefore, the correct answer is C."
+352,text,choice,A,A,True,"To show the statement **“equal angles are opposite angles”** is false, we need an example where:
+
+1. Two angles are **equal**.
+2. But they are **not opposite angles**.
+
+Looking at the options:
+
+- **A** shows two angles, both measuring **30°**, but they are adjacent angles sharing a common side, not opposite angles. This is a counterexample.
+- **B** shows equal angles that are opposite angles, so it does not disprove the statement.
+- **C** shows opposite angles with different measures, but it does not show equal non-opposite angles.
+- **D** shows angles of **40°** and **30°**, so they are not equal.
+
+Therefore, the correct answer is **A**."
+752,text,choice,B,B,True,"Step by step:
+
+1. A structure made of **triangles** is generally stable because a triangle cannot change shape without changing the length of its sides.
+2. A **quadrilateral without any diagonal brace** is not stable, because it can deform into a parallelogram-like shape.
+3. Option A has a diagonal, forming triangular parts, so it is stable.
+4. Option B is just a square/rectangle with no diagonal support, so it is not stable.
+5. Option C has diagonal members that divide it into triangular regions, so it is stable.
+6. Option D has cross diagonals, making it stable.
+
+Therefore, the correct answer is B."
+960,text,choice,D,D,True,"After intense exercise stops:
+
+1. The person’s heart rate is initially high.
+2. As time passes, the heart rate gradually decreases.
+3. It will not decrease to 0, because the heart must keep beating.
+4. Instead, it approaches the normal resting heart rate.
+
+Among the graphs, only option D shows a rapid decrease at first and then gradually leveling off above 0.
+
+Therefore, the correct answer is D."
+343,vision,choice,C,C,True,"For point \(P(a-1,\ a+2)\) to be in the **second quadrant**:
+
+- The \(x\)-coordinate must be negative:  
+  \[
+  a-1<0 \Rightarrow a<1
+  \]
+
+- The \(y\)-coordinate must be positive:  
+  \[
+  a+2>0 \Rightarrow a>-2
+  \]
+
+Combining these inequalities:
+
+\[
+-2<a<1
+\]
+
+So the range of \(a\) is the open interval \((-2,1)\), with open circles at \(-2\) and \(1\), and shading between them.
+
+Therefore, the correct answer is C."
+1004,vision,choice,D,D,True,"The area of a triangle is
+
+\[
+A=\frac12 xy
+\]
+
+where \(x\) is the base and \(y\) is the height.
+
+Given:
+
+\[
+A=15
+\]
+
+So:
+
+\[
+\frac12 xy=15
+\]
+
+Multiply both sides by 2:
+
+\[
+xy=30
+\]
+
+Thus:
+
+\[
+y=\frac{30}{x}
+\]
+
+Since both the base and height must be positive,
+
+\[
+x>0,\quad y>0
+\]
+
+So the graph is a decreasing hyperbola only in the first quadrant, approaching both axes but never touching them.
+
+This matches option D.
+
+Therefore, the correct answer is D"
+131,vision,choice,B,D,False,"Step 1: The mirror \(EF\) is horizontal, so the normal at the point of reflection is vertical.
+
+Step 2: Extend the incident ray from \(P\) inside the shaded region until it reaches the mirror \(EF\).
+
+Step 3: By the law of reflection,
+
+\[
+\text{angle of incidence}=\text{angle of reflection}.
+\]
+
+Since the mirror is horizontal, the reflected ray must be symmetric to the incident ray about the vertical normal.
+
+Step 4: The incident ray from \(P\) travels downward to the right at a relatively small angle to the horizontal. After reflection, it should travel upward to the right at the same angle to the horizontal.
+
+Step 5: Comparing the four possible outgoing directions, the ray toward \(D\) has the matching inclination. The rays toward \(A\), \(B\), and \(C\) are too steep.
+
+Therefore, the correct answer is D"
+1910,vision,multi-step,"(1) B (3, 5); (2) (3, 4);（3）7.5.",N/A,False,"(1) \(B(3,5)\)
+
+(2) \(D(3,4)\)
+
+(3) \(\dfrac{15}{2}\)"
+565,vision,choice,A,D,False,"Step by step:
+
+1. The plane flies **east** from \(P\) to \(Q\), so \(Q\) should be to the **right** of \(P\).  
+2. An **angle of elevation** is measured **upward from the horizontal line** at the observation point.  
+3. At \(P\), the line of sight \(PR\) should make a \(30^\circ\) angle **above** the horizontal \(PQ\).  
+4. At \(Q\), the line of sight \(QR\) should make a \(45^\circ\) angle **above** the horizontal direction toward \(P\).  
+5. Among the diagrams, only **D** places \(R\) above \(PQ\) and shows the angles \(30^\circ\) at \(P\) and \(45^\circ\) at \(Q\) measured from the horizontal.
+
+Therefore, the correct answer is D."
+1678,vision,single-step,6,N/A,False,6
+409,vision,choice,A,A,True,"From the **top view**, the solid has cubes placed in **4 footprint positions**:
+
+- 3 positions in one row
+- 1 extra position behind/in front of the leftmost position
+
+So there are 4 vertical stacks.
+
+From the **front view**, the heights across the 3 columns are:
+
+- Left column: height 2
+- Middle column: height 1
+- Right column: height 1
+
+From the **left view**, both depth positions have height 2.  
+That means both stacks in the left column must be height 2, because only the left column can reach height 2 in the front view.
+
+So the stack heights are:
+
+- Left-back/left-front: 2 and 2
+- Middle: 1
+- Right: 1
+
+Total cubes:
+
+\[
+2+2+1+1=6
+\]
+
+Therefore, the correct answer is A"
+121,vision,choice,A,A,True,"Let the overall width be \(4\text{ cm}\) and the overall height be \(2\text{ cm}\).
+
+### Option C
+This is a rectangle:
+
+\[
+P = 2(4+2)=12\text{ cm}
+\]
+
+### Options B and D
+These shapes have “steps” sticking upward, but the total horizontal distance still adds up to \(4+4\), and the total vertical distance still adds up to \(2+2\).
+
+So each has perimeter:
+
+\[
+P=12\text{ cm}
+\]
+
+### Option A
+This shape is like the rectangle, but with a rectangular notch cut into the top. The notch adds two extra vertical sides to the perimeter.
+
+So its perimeter is:
+
+\[
+12\text{ cm} + \text{extra length}
+\]
+
+Thus Option A has the longest perimeter.
+
+Therefore, the correct answer is A."
+1698,vision,single-step,9,N/A,False,8
+1619,vision,single-step,9,N/A,False,9
+701,vision,choice,B,B,True,"Looking at the object step by step:
+
+1. The main horizontal water pipe is a cylinder whose axis runs left–right.  
+   - From the **left view**, we are looking along this cylinder’s axis, so it appears as a **circle**.
+
+2. The vertical branch pipe is also a cylinder, with its axis going upward.  
+   - From the left view, this vertical cylinder appears as a **rectangle**.
+
+3. Since the vertical pipe intersects the top of the horizontal pipe, the rectangle and circle overlap in the view.  
+   - The visible outline becomes a **rectangle on top with a circular lower part**, matching option **B**.
+
+Therefore, the correct answer is B."
+546,vision,choice,A,A,True,"From the three views:
+
+1. **Front view**:  
+   - The left part is a full rectangle.
+   - The right part has a **sloping top edge** and a **vertical right edge**, forming a trapezoid-like projection.
+
+2. **Top view**:  
+   - The left part is rectangular.
+   - The right part narrows to a point/edge, giving a **triangular projection** on the right.
+
+3. **Left view**:  
+   - The outside outline is a rectangle.
+   - The dashed hidden lines form a “Y” shape, indicating that the triangular/sloping part is hidden behind the rectangular block when viewed from the left.
+
+Among the options, only **Option A** matches all three projections: it has a rectangular block on the left and a sloped triangular extension on the right whose hidden edges match the dashed lines in the left view.
+
+Therefore, the correct answer is A."
+740,vision,choice,B,B,True,"Congruent figures have the **same shape and the same size**, though they may be turned, flipped, or moved.
+
+Step by step:
+
+- **A:** The two circles are different sizes, so they are **not congruent**.
+- **B:** The two block figures are made of the same-sized squares in the same overall shape, just flipped. They are **congruent**.
+- **C:** The two squares are different sizes, so they are **not congruent**.
+- **D:** The two triangles are not the same shape/angle structure, so they are **not congruent**.
+
+Therefore, the correct answer is **B**."
+1729,vision,single-step,hollow cylinder,N/A,False,Hollow cylinder
+189,vision,choice,B,B,True,"The arrow labeled “正面” indicates that we should look at the object from the front face.
+
+Step by step:
+
+1. The overall front projection is a rectangle.
+2. On the front face, there is one visible slanted edge running from the upper edge down to the lower-right corner.
+3. There are not two parallel diagonal lines, so A is incorrect.
+4. There is no rectangular step shape, so C is incorrect.
+5. The diagonal is not just a small corner line, so D is incorrect.
+
+Therefore, the correct answer is B."
+766,vision,choice,C,C,True,"In the first triangle:
+
+- Side \(a\) and side \(c\) meet at the top vertex.
+- The angle between side \(a\) and side \(c\) is \(50^\circ\).
+
+In the second triangle:
+
+- The angle \(\alpha\) is also the angle between side \(a\) and side \(c\).
+
+Since the two triangles are congruent, corresponding angles are equal.
+
+So,
+
+\[
+\alpha = 50^\circ
+\]
+
+Therefore, the correct answer is C"
+1015,vision,choice,D,D,True,"Step by step:
+
+- **Complementary angles** are two angles whose measures add up to **90°**.
+- **Option A:** Angles 1 and 2 form a straight line, so they add to **180°**, not 90°.
+- **Option B:** There is no indication that angles 1 and 2 add to 90°.
+- **Option C:** Angles 1 and 2 are vertical angles, so they are equal, but not necessarily complementary.
+- **Option D:** The straight angle is **180°**, and the middle angle is marked **90°**. So  
+  \[
+  \angle 1 + 90^\circ + \angle 2 = 180^\circ
+  \]
+  Therefore,
+  \[
+  \angle 1 + \angle 2 = 90^\circ
+  \]
+  So angles 1 and 2 are complementary.
+
+Therefore, the correct answer is D"
+210,vision,choice,A,A,True,"Given:
+
+- Radius of circle \(O\): \(OA = 2\)
+- Distance \(OB = \sqrt{5}\)
+
+Compare the two lengths:
+
+\[
+\sqrt{5} \approx 2.236
+\]
+
+Since
+
+\[
+\sqrt{5} > 2
+\]
+
+we have:
+
+\[
+OB > OA
+\]
+
+So point \(B\) must be farther from the center \(O\) than the radius of the circle. Therefore, \(B\) must lie **outside** the circle.
+
+Looking at the figures:
+
+- A: \(B\) is outside the circle.
+- B: \(B\) is on the circle.
+- C: \(B\) is inside the circle.
+- D: \(B\) is inside the circle.
+
+Therefore, the correct answer is A."
+1115,vision,single-step,"Between two points, the shortest path is a straight line",N/A,False,两点之间线段最短
+666,vision,choice,B,B,True,"Step by step:
+
+1. **Option A** is a slanted parallelogram. A general parallelogram does **not** have equal diagonals.  
+2. **Option B** is a rectangle/square. Rectangles and squares **always have equal diagonals**.  
+3. **Option C** is also a slanted parallelogram. Its diagonals are **not necessarily equal**.  
+4. **Option D** is a trapezium/trapezoid, and it is not shown as an isosceles trapezoid, so its diagonals are **not necessarily equal**.
+
+Therefore, the correct answer is **B**."
+385,vision,choice,A,A,True,"Step-by-step reasoning:
+
+1. The original solid is part of a vertical cylinder, so its top view must be based on a circular outline or part of a circular outline.
+
+2. The cutting plane is an inclined plane. Its intersection with the top face of the cylinder appears in the top view as a straight line inside the circular outline.
+
+3. Options B and D have a rectangular part extending beyond the circular cylinder outline, which is impossible for the top view of a part of a cylinder. So B and D are eliminated.
+
+4. Between A and C, the difference is whether the internal straight line is solid or dashed.
+
+5. This internal line represents the visible intersection of the cutting plane with the upper face of the cylinder, so it should be drawn as a solid line, not a dashed hidden line.
+
+Therefore, the correct answer is A"
+665,vision,choice,C,C,True,"A pyramid is a solid with:
+
+1. A polygon base (such as a triangle or square).
+2. Triangular faces that meet at one point called the apex.
+
+Looking at the options:
+
+- **A** is a cylinder.
+- **B** is a cone.
+- **C** has triangular faces meeting at a single top point, so it is a pyramid.
+- **D** is a sphere.
+
+Therefore, the correct answer is C"
+1660,vision,single-step,135,N/A,False,162

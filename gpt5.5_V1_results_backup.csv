@@ -1,0 +1,85 @@
+problem_id,modality,answer_type,ground_truth,gpt_answer,gpt_correct,gpt_response
+83,text,choice,C,N/A,False,
+1917,text,multi-step,"(1)70
+
+(2) $5^{\circ}$",N/A,False,
+1090,text,choice,C,N/A,False,
+417,text,choice,A,N/A,False,
+962,text,choice,C,N/A,False,
+759,text,choice,B,B,True,"At the same moment, the sun’s rays make the same angle, so the tree and the flagpole form similar right triangles with their shadows.
+
+For the tree:
+
+\[
+\frac{\text{height}}{\text{shadow}}=\frac{3}{1.2}
+\]
+
+For the flagpole, let its shadow be \(x\) meters:
+
+\[
+\frac{5}{x}=\frac{3}{1.2}
+\]
+
+Solve:
+
+\[
+3x=5\times1.2
+\]
+
+\[
+3x=6
+\]
+
+\[
+x=2
+\]
+
+So the flagpole’s shadow is **2 meters**.
+
+Therefore, the correct answer is B."
+1023,text,choice,B,N/A,False,
+1541,text,single-step,14,N/A,False,
+115,text,choice,B,N/A,False,
+1798,text,single-step,$4 n+2 / 2+4 n$,N/A,False,
+559,text,choice,B,N/A,False,
+244,text,choice,A,N/A,False,
+302,text,choice,A,N/A,False,
+991,text,choice,B,N/A,False,
+352,text,choice,A,N/A,False,
+752,text,choice,B,N/A,False,
+960,text,choice,D,N/A,False,
+343,vision,choice,C,N/A,False,
+1004,vision,choice,D,N/A,False,
+131,vision,choice,B,N/A,False,
+1910,vision,multi-step,"(1) B (3, 5); (2) (3, 4);（3）7.5.",N/A,False,
+565,vision,choice,A,N/A,False,
+1678,vision,single-step,6,N/A,False,
+409,vision,choice,A,N/A,False,
+121,vision,choice,A,N/A,False,
+1698,vision,single-step,9,N/A,False,
+1619,vision,single-step,9,N/A,False,
+701,vision,choice,B,N/A,False,
+546,vision,choice,A,N/A,False,
+740,vision,choice,B,N/A,False,
+1729,vision,single-step,hollow cylinder,N/A,False,
+189,vision,choice,B,N/A,False,
+766,vision,choice,C,N/A,False,
+1015,vision,choice,D,N/A,False,
+210,vision,choice,A,N/A,False,
+1115,vision,single-step,"Between two points, the shortest path is a straight line",N/A,False,
+666,vision,choice,B,N/A,False,
+385,vision,choice,A,N/A,False,
+665,vision,choice,C,C,True,"A pyramid is a solid that has:
+
+1. A polygon-shaped base  
+2. Triangular faces that meet at a single top point called the apex  
+
+Looking at the options:
+
+- A is a cylinder.  
+- B is a cone.  
+- C has a polygon base and triangular faces meeting at a point, so it is a pyramid.  
+- D is a sphere.  
+
+Therefore, the correct answer is C"
+1660,vision,single-step,135,N/A,False,
